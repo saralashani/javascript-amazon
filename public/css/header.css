@@ -1,0 +1,312 @@
+
+@media screen and (min-width:0px) {
+      .container{
+    
+width: 100%;
+height: 120px;
+background-color:#231f20 ;
+display: flex;
+flex-direction: row ;
+flex-wrap: wrap;
+position: relative;
+
+.menu-berger{
+    width: 50px;
+    height: 50px;
+    fill: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.image-logo{
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: start;
+  padding-bottom: 85px;
+}
+
+.location{
+    width: 50px;
+    height: 50px;
+    
+    
+    fill: whitesmoke;
+}
+
+.icons{
+    width: 50px;
+    height: 50px;
+    fill:whitesmoke;
+   display: flex;
+position: absolute;
+right: 20px;
+
+
+  
+    
+}
+
+.search-menu{
+   width: 90%;
+   height: 60px;
+    position: absolute;
+    top: 60px;
+    margin-left: 20px;
+    input{
+        width: 100%;
+        height: 40px;
+    }
+    .search-svg{
+        width: 40px;
+        height: 40px;
+        background-color: rgb(230, 203, 55);
+        position: absolute;
+        bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+       right: 0;
+       
+    }
+}
+}
+}
+
+/* start sm reponsive */
+
+
+
+@media screen and (min-width:568px) {
+    .wrapper{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+              .container{
+    
+width: 100%;
+height: 150px;
+background-color:#231f20 ;
+display: flex;
+flex-direction: row ;
+flex-wrap: wrap;
+position: relative;
+
+.menu-berger{
+    width: 50px;
+    height: 30px;
+    fill: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.image-logo{
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: start;
+  padding-bottom: 85px;
+}
+
+.location{
+    width: 100px;
+    height: 50px;
+position: absolute;
+top: 60px;
+}
+
+
+.icons{
+    width: 50px;
+    height: 50px;
+    fill:whitesmoke;
+    display: flex;
+ 
+   align-items: center;
+    
+}
+
+.search-menu{
+   width: 90%;
+   height: 60px;
+    position: absolute;
+    top: 80px;
+    margin-left: 50px;
+    input{
+        width: 100%;
+        height: 40px;
+    }
+    .search-svg{
+        width: 40px;
+        height: 40px;
+        background-color: rgb(230, 203, 55);
+        position: absolute;
+        bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+       right: 0;
+    }
+}
+}
+    }
+
+}
+
+
+/* desktop */
+
+@media screen and (min-width:768px) {
+.wrapper{
+    width: 100%;
+   
+          .container{
+    
+width: 100%;
+height: 100px;
+background-color:#231f20 ;
+display: flex;
+flex-direction: row ;
+flex-wrap: wrap;
+position: relative;
+
+
+
+.image-logo{
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: start;
+  padding-bottom: 85px;
+}
+
+.locatin{
+overflow: hidden;
+}
+
+.icons{
+    width: 50px;
+    height: 50px;
+    display: flex;
+   margin-left: 170px;
+   align-items: center;
+   
+    
+}
+
+.search-menu{
+   width: 60%;
+   height: 60px;
+    position: absolute;
+    top: 20px;
+    margin-left: 200px;
+   
+    input{
+        width: 100%;
+        height: 40px;
+    }
+    .search-svg{
+        width: 40px;
+        height: 40px;
+        background-color: rgb(230, 203, 55);
+        position: absolute;
+        bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+       right: 0;
+      
+    }
+}
+}
+}
+}
+
+
+@media screen and (min-width:992px){
+ 
+
+.wrapper{
+    width: 100%;
+   
+          .container{
+    
+width: 100%;
+height: 100px;
+background-color:#231f20 ;
+display: flex;
+flex-direction: row ;
+flex-wrap: wrap;
+position: relative;
+
+.menu-berger{
+    width: 50px;
+    height: 30px;
+    fill: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 158px;
+
+
+}
+
+.image-logo{
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: start;
+  padding-bottom: 85px;
+}
+
+.locatin{
+overflow: hidden;
+}
+
+.icons{
+    width: 50px;
+    height: 50px;
+    fill:whitesmoke;
+    display: flex;
+   margin-left: 170px;
+   align-items: center;
+   background-color: #231f20;
+    
+}
+
+.search-menu{
+   width: 60%;
+   height: 60px;
+    position: absolute;
+    top: 20px;
+ margin-left: 270px;
+    input{
+        width: 100%;
+        height: 40px;
+    }
+    .search-svg{
+        width: 40px;
+        height: 40px;
+        background-color: rgb(230, 203, 55);
+        position: absolute;
+        bottom: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+       right: 0;
+    }
+}
+
+
+}
+}
+}
+ 
+
+
+
